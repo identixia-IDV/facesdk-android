@@ -1,0 +1,180 @@
+{
+  "schema": 1,
+  "groupId": "com.identixia",
+  "version": "1.0.1",
+  "generated": "2026-11-30T13:34:55Z",
+  "bom": {
+    "artifactId": "facesdk-bom",
+    "packaging": "pom"
+  },
+  "artifacts": [
+    {
+      "groupId": "com.identixia",
+      "artifactId": "facesdk-engine",
+      "version": "1.0.1",
+      "packaging": "aar",
+      "description": "Identixia Face SDK engine: packed model, inference runtime, detection, quality, recognition templates, passive liveness and tracking.",
+      "dependencies": [
+        {
+          "group": "androidx.annotation",
+          "name": "annotation",
+          "version": "1.8.2",
+          "scope": "runtime"
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "name": "kotlin-stdlib",
+          "version": "2.0.21",
+          "scope": "runtime"
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "name": "kotlinx-coroutines-android",
+          "version": "1.8.1",
+          "scope": "runtime"
+        }
+      ],
+      "file": "facesdk-engine.aar",
+      "sizeBytes": 79783390,
+      "sha256": "30baa9565c0174fbda0d07162daf209b4cc23293890a4eda0c4f6e5290d0b1fd"
+    },
+    {
+      "groupId": "com.identixia",
+      "artifactId": "facesdk-camera",
+      "version": "1.0.1",
+      "packaging": "aar",
+      "description": "Identixia Face SDK camera: CameraX capture, frame conversion and lifecycle, feeding the engine without building a bitmap per frame.",
+      "dependencies": [
+        {
+          "group": "androidx.camera",
+          "name": "camera-camera2",
+          "version": "1.3.4",
+          "scope": "runtime"
+        },
+        {
+          "group": "androidx.camera",
+          "name": "camera-core",
+          "version": "1.3.4",
+          "scope": "compile"
+        },
+        {
+          "group": "androidx.camera",
+          "name": "camera-lifecycle",
+          "version": "1.3.4",
+          "scope": "runtime"
+        },
+        {
+          "group": "androidx.camera",
+          "name": "camera-view",
+          "version": "1.3.4",
+          "scope": "compile"
+        },
+        {
+          "group": "androidx.core",
+          "name": "core-ktx",
+          "version": "1.13.1",
+          "scope": "runtime"
+        },
+        {
+          "group": "androidx.exifinterface",
+          "name": "exifinterface",
+          "version": "1.3.7",
+          "scope": "runtime"
+        },
+        {
+          "group": "com.identixia",
+          "name": "facesdk-engine",
+          "version": "1.0.1",
+          "scope": "compile"
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "name": "kotlin-stdlib",
+          "version": "2.0.21",
+          "scope": "runtime"
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "name": "kotlinx-coroutines-android",
+          "version": "1.8.1",
+          "scope": "runtime"
+        }
+      ],
+      "file": "facesdk-camera.aar",
+      "sizeBytes": 16787,
+      "sha256": "9cb5f967f0ef77dfbaa20f18f88f6b0ae3949de430b8a7a26a0337d84b49f478"
+    },
+    {
+      "groupId": "com.identixia",
+      "artifactId": "facesdk-ui",
+      "version": "1.0.1",
+      "packaging": "aar",
+      "description": "Identixia Face SDK UI: the Identixia design system plus ready-made capture, enrolment, verification and liveness flows in Jetpack Compose.",
+      "dependencies": [
+        {
+          "group": "androidx.activity",
+          "name": "activity-compose",
+          "version": "1.9.2",
+          "scope": "runtime"
+        },
+        {
+          "group": "androidx.compose.animation",
+          "name": "animation",
+          "version": "1.7.3",
+          "scope": "runtime"
+        },
+        {
+          "group": "androidx.compose.material3",
+          "name": "material3",
+          "version": "1.3.0",
+          "scope": "compile"
+        },
+        {
+          "group": "androidx.compose.material",
+          "name": "material-icons-extended",
+          "version": "1.7.3",
+          "scope": "runtime"
+        },
+        {
+          "group": "androidx.compose.ui",
+          "name": "ui",
+          "version": "1.7.3",
+          "scope": "compile"
+        },
+        {
+          "group": "androidx.compose.ui",
+          "name": "ui-graphics",
+          "version": "1.7.3",
+          "scope": "compile"
+        },
+        {
+          "group": "androidx.core",
+          "name": "core-ktx",
+          "version": "1.13.1",
+          "scope": "runtime"
+        },
+        {
+          "group": "androidx.lifecycle",
+          "name": "lifecycle-runtime-compose",
+          "version": "2.8.6",
+          "scope": "runtime"
+        },
+        {
+          "group": "com.identixia",
+          "name": "facesdk-camera",
+          "version": "1.0.1",
+          "scope": "compile"
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "name": "kotlin-stdlib",
+          "version": "2.0.21",
+          "scope": "runtime"
+        }
+      ],
+      "file": "facesdk-ui.aar",
+      "sizeBytes": 188327,
+      "sha256": "9831797b507985dd4f82ff61452e50cd3f57db7e5d9280ba91ba3e2f941a7d6d"
+    }
+  ]
+}
