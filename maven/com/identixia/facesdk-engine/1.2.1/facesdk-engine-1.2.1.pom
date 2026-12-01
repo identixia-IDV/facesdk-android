@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>com.identixia</groupId>
+  <artifactId>facesdk-engine</artifactId>
+  <version>1.2.1</version>
+  <packaging>aar</packaging>
+  <name>facesdk-engine</name>
+  <description>Identixia Face SDK engine: packed model, inference runtime, detection, quality, recognition templates, passive liveness and tracking.</description>
+  <url>https://identixia.com</url>
+  <organization>
+    <name>Identixia</name>
+    <url>https://identixia.com</url>
+  </organization>
+  <licenses>
+    <license>
+      <name>Identixia SDK Licence</name>
+      <url>https://identixia.com</url>
+      <distribution>repo</distribution>
+    </license>
+  </licenses>
+  <scm>
+    <url>https://github.com/identixia-IDV/facesdk-android</url>
+  </scm>
+  <dependencies>
+    <dependency>
+      <groupId>androidx.annotation</groupId>
+      <artifactId>annotation</artifactId>
+      <version>1.8.2</version>
+      <scope>runtime</scope>
+    </dependency>
+    <dependency>
+      <groupId>org.jetbrains.kotlin</groupId>
+      <artifactId>kotlin-stdlib</artifactId>
+      <version>2.0.21</version>
+      <scope>runtime</scope>
+    </dependency>
+    <dependency>
+      <groupId>org.jetbrains.kotlinx</groupId>
+      <artifactId>kotlinx-coroutines-android</artifactId>
+      <version>1.8.1</version>
+      <scope>compile</scope>
+    </dependency>
+  </dependencies>
+</project>
