@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "groupId": "com.identixia",
-  "version": "1.2.1",
-  "generated": "2026-12-01T01:14:08Z",
+  "version": "1.2.2",
+  "generated": "2026-12-01T14:41:20Z",
   "bom": {
     "artifactId": "facesdk-bom",
     "packaging": "pom"
@@ -11,7 +11,7 @@
     {
       "groupId": "com.identixia",
       "artifactId": "facesdk-engine",
-      "version": "1.2.1",
+      "version": "1.2.2",
       "packaging": "aar",
       "description": "Identixia Face SDK engine: packed model, inference runtime, detection, quality, recognition templates, passive liveness and tracking.",
       "dependencies": [
@@ -35,13 +35,13 @@
         }
       ],
       "file": "facesdk-engine.aar",
-      "sizeBytes": 79822809,
-      "sha256": "9590296663de3b24a139747fdd148520dc9be2d4cd0f359eeb9e7fc63cfd8e72"
+      "sizeBytes": 79826874,
+      "sha256": "b2e6ca8dbddeaf46a3dab0a486bb3a4f99bd69166408b4302d810928fbf858ec"
     },
     {
       "groupId": "com.identixia",
       "artifactId": "facesdk-camera",
-      "version": "1.2.1",
+      "version": "1.2.2",
       "packaging": "aar",
       "description": "Identixia Face SDK camera: CameraX capture, frame conversion and lifecycle, feeding the engine without building a bitmap per frame.",
       "dependencies": [
@@ -84,7 +84,7 @@
         {
           "group": "com.identixia",
           "name": "facesdk-engine",
-          "version": "1.2.1",
+          "version": "1.2.2",
           "scope": "compile"
         },
         {
@@ -107,7 +107,7 @@
     {
       "groupId": "com.identixia",
       "artifactId": "facesdk-ui",
-      "version": "1.2.1",
+      "version": "1.2.2",
       "packaging": "aar",
       "description": "Identixia Face SDK UI: the Identixia design system plus ready-made capture, enrolment, verification and liveness flows in Jetpack Compose.",
       "dependencies": [
@@ -162,7 +162,7 @@
         {
           "group": "com.identixia",
           "name": "facesdk-camera",
-          "version": "1.2.1",
+          "version": "1.2.2",
           "scope": "compile"
         },
         {
@@ -173,8 +173,8 @@
         }
       ],
       "file": "facesdk-ui.aar",
-      "sizeBytes": 351328,
-      "sha256": "e1cf8766686771e0238d815e5a900ea27795e79d9bc7eb0ce0ec0e471c1a4e8d"
+      "sizeBytes": 362675,
+      "sha256": "eb70cc624eaaafaa88fac73b6e1bde345babd31f6c431aacbd27496c950da5fa"
     }
   ]
 }
