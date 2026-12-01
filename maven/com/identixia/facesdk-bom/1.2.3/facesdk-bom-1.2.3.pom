@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>com.identixia</groupId>
+  <artifactId>facesdk-bom</artifactId>
+  <version>1.2.3</version>
+  <packaging>pom</packaging>
+  <name>facesdk-bom</name>
+  <description>Identixia Face SDK bill of materials: one tested set of module versions.</description>
+  <url>https://identixia.com</url>
+  <organization>
+    <name>Identixia</name>
+    <url>https://identixia.com</url>
+  </organization>
+  <licenses>
+    <license>
+      <name>Identixia SDK Licence</name>
+      <url>https://identixia.com</url>
+      <distribution>repo</distribution>
+    </license>
+  </licenses>
+  <scm>
+    <url>https://github.com/identixia-IDV/facesdk-android</url>
+  </scm>
+  <dependencyManagement>
+    <dependencies>
+      <dependency>
+        <groupId>com.identixia</groupId>
+        <artifactId>facesdk-engine</artifactId>
+        <version>1.2.3</version>
+        <type>aar</type>
+      </dependency>
+      <dependency>
+        <groupId>com.identixia</groupId>
+        <artifactId>facesdk-camera</artifactId>
+        <version>1.2.3</version>
+        <type>aar</type>
+      </dependency>
+      <dependency>
+        <groupId>com.identixia</groupId>
+        <artifactId>facesdk-ui</artifactId>
+        <version>1.2.3</version>
+        <type>aar</type>
+      </dependency>
+    </dependencies>
+  </dependencyManagement>
+</project>

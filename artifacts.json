@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "groupId": "com.identixia",
-  "version": "1.2.2",
-  "generated": "2026-12-01T14:41:20Z",
+  "version": "1.2.3",
+  "generated": "2026-12-01T15:59:00Z",
   "bom": {
     "artifactId": "facesdk-bom",
     "packaging": "pom"
@@ -11,7 +11,7 @@
     {
       "groupId": "com.identixia",
       "artifactId": "facesdk-engine",
-      "version": "1.2.2",
+      "version": "1.2.3",
       "packaging": "aar",
       "description": "Identixia Face SDK engine: packed model, inference runtime, detection, quality, recognition templates, passive liveness and tracking.",
       "dependencies": [
@@ -35,13 +35,13 @@
         }
       ],
       "file": "facesdk-engine.aar",
-      "sizeBytes": 79826874,
-      "sha256": "b2e6ca8dbddeaf46a3dab0a486bb3a4f99bd69166408b4302d810928fbf858ec"
+      "sizeBytes": 79826884,
+      "sha256": "563d461418d1ae1795b760739fe40b6c14886b6c2a8533dbc541980f03fb0bf2"
     },
     {
       "groupId": "com.identixia",
       "artifactId": "facesdk-camera",
-      "version": "1.2.2",
+      "version": "1.2.3",
       "packaging": "aar",
       "description": "Identixia Face SDK camera: CameraX capture, frame conversion and lifecycle, feeding the engine without building a bitmap per frame.",
       "dependencies": [
@@ -84,7 +84,7 @@
         {
           "group": "com.identixia",
           "name": "facesdk-engine",
-          "version": "1.2.2",
+          "version": "1.2.3",
           "scope": "compile"
         },
         {
@@ -107,7 +107,7 @@
     {
       "groupId": "com.identixia",
       "artifactId": "facesdk-ui",
-      "version": "1.2.2",
+      "version": "1.2.3",
       "packaging": "aar",
       "description": "Identixia Face SDK UI: the Identixia design system plus ready-made capture, enrolment, verification and liveness flows in Jetpack Compose.",
       "dependencies": [
@@ -162,7 +162,7 @@
         {
           "group": "com.identixia",
           "name": "facesdk-camera",
-          "version": "1.2.2",
+          "version": "1.2.3",
           "scope": "compile"
         },
         {
