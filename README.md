@@ -30,7 +30,7 @@ This repository is the release archive for the built libraries. Each git tag, su
 | `com.identixia:facesdk-ui` | Jetpack Compose capture, enrolment, verification, and liveness screens |
 | `com.identixia:facesdk-bom` | One version pin for the three modules above |
 
-Current release: **1.1.0**. The files for each release are in `maven/com/identixia/`. `artifacts.json` records the size and SHA-256 of the current AARs.
+Current release: **1.3.0**. The files for each release are in `maven/com/identixia/`. `artifacts.json` records the size and SHA-256 of the current AARs.
 
 ## Install
 
@@ -65,7 +65,7 @@ dependencyResolutionManagement {
 
 ```kotlin
 dependencies {
-    implementation(platform("com.identixia:facesdk-bom:1.1.0"))
+    implementation(platform("com.identixia:facesdk-bom:1.3.0"))
     implementation("com.identixia:facesdk-engine")
     implementation("com.identixia:facesdk-camera")
     implementation("com.identixia:facesdk-ui")
@@ -101,8 +101,8 @@ Email the machine code and application id to [contact@identixia.com](mailto:cont
 Tags live in this repository, not in the Identixia source tree. From this directory:
 
 ```bash
-git tag v1.1.0
-git push origin v1.1.0
+git tag v1.3.0
+git push origin v1.3.0
 ```
 
-`origin` is `https://github.com/identixia-IDV/facesdk-android.git`. Do not reuse a version. If `1.1.0` is wrong, release `1.1.1`.
+`origin` is `https://github.com/identixia-IDV/facesdk-android.git`. Do not reuse a version. If `1.3.0` is wrong, release `1.3.1`.
